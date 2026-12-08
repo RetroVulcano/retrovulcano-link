@@ -21,6 +21,5 @@ Web estática responsive para publicar en GitHub Pages.
 Documentación oficial: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site
 
 ## Antes de publicar
-- Comprueba que el enlace de LinkedIn es correcto.
 - Los proyectos enlazan a `https://www.orbeautomata.es/` y `https://pulsayjuega.es/`.
 - La web no carga recursos de terceros (tipografías del sistema).
